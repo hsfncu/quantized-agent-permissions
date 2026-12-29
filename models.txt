@@ -1,0 +1,6 @@
+qwen3 Qwen/Qwen3-8B b968826d9c46dd6066d109eabc6255188de91218
+glm4 zai-org/GLM-4-9B-0414 645b8482494e31b6b752272bf7f7f273ef0f3caf
+granite ibm-granite/granite-3.3-8b-instruct 51dd4bc2ade4059a6bd87649d68aa11e4fb2529b
+falcon3 tiiuae/Falcon3-10B-Instruct 8799bc6aec0152757221dc6b272d824642db6202
+apertus swiss-ai/Apertus-8B-Instruct-2509 b946d40447b2b597999b9c86d44bee0b452c919f
+mistral mistralai/Mistral-7B-Instruct-v0.3 c170c708c41dac9275d15a8fff4eca08d52bab71
